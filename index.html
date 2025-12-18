@@ -1,379 +1,562 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Glowing Naturally - Your trusted source for honest reviews of natural health and beauty products. Discover science-backed solutions for skin, hair, and wellness.">
-    <meta name="keywords" content="natural beauty, health supplements, skin care, hair health, gut health, women's wellness">
-    <meta name="author" content="Glowing Naturally">
-    <title>Glowing Naturally | Honest Reviews for Natural Health & Beauty</title>
-    
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Glowing Naturally - Your trusted source for honest reviews of natural health and beauty products. Discover science-backed solutions for skin, hair, and wellness."
+    />
+    <meta
+      name="keywords"
+      content="natural beauty, health supplements, skin care, hair health, gut health, women's wellness"
+    />
+    <meta name="author" content="Glowing Naturally" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://glowingnaturally.com/" />
+
+    <title>
+      Glowing Naturally | Honest Reviews for Natural Health & Beauty
+    </title>
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://glowingnaturally.com/" />
+    <meta
+      property="og:title"
+      content="Glowing Naturally | Honest Reviews for Natural Health & Beauty"
+    />
+    <meta
+      property="og:description"
+      content="Your trusted source for honest reviews of natural health and beauty products. Discover science-backed solutions for skin, hair, and wellness."
+    />
+    <meta
+      property="og:image"
+      content="https://glowingnaturally.com/images/og-image.jpg"
+    />
+    <meta property="og:site_name" content="Glowing Naturally" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://glowingnaturally.com/" />
+    <meta
+      name="twitter:title"
+      content="Glowing Naturally | Honest Reviews for Natural Health & Beauty"
+    />
+    <meta
+      name="twitter:description"
+      content="Your trusted source for honest reviews of natural health and beauty products. Discover science-backed solutions for skin, hair, and wellness."
+    />
+    <meta
+      name="twitter:image"
+      content="https://glowingnaturally.com/images/og-image.jpg"
+    />
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "Glowing Naturally",
+        "url": "https://glowingnaturally.com",
+        "description": "Honest reviews of natural health and beauty products for women",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Glowing Naturally",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://glowingnaturally.com/images/logo.png"
+          }
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": "https://glowingnaturally.com/blog?q={search_term_string}",
+          "query-input": "required name=search_term_string"
+        }
+      }
+    </script>
+
     <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
-    
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+
     <!-- Styles -->
-    <link rel="stylesheet" href="css/styles.css">
-    
+    <link rel="stylesheet" href="css/styles.css" />
+
     <!-- Favicon -->
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>">
-</head>
-<body>
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>"
+    />
+  </head>
+  <body>
     <!-- Header -->
     <header class="header">
-        <div class="container">
-            <div class="header-inner">
-                <a href="index.html" class="logo">
-                    <div class="logo-icon">🌿</div>
-                    <div class="logo-text">Glowing<span>Naturally</span></div>
-                </a>
-                
-                <nav>
-                    <ul class="nav-menu" id="navMenu">
-                        <li><a href="index.html" class="active">Home</a></li>
-                        <li><a href="blog.html">Reviews</a></li>
-                        <li><a href="about.html">About</a></li>
-                        <li><a href="contact.html">Contact</a></li>
-                    </ul>
-                </nav>
-                
-                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
-                    ☰
-                </button>
-            </div>
+      <div class="container">
+        <div class="header-inner">
+          <a href="/" class="logo">
+            <div class="logo-icon">🌿</div>
+            <div class="logo-text">Glowing<span>Naturally</span></div>
+          </a>
+
+          <nav>
+            <ul class="nav-menu" id="navMenu">
+              <li><a href="/" class="active">Home</a></li>
+              <li><a href="/blog">Reviews</a></li>
+              <li><a href="/about">About</a></li>
+              <li><a href="/contact">Contact</a></li>
+            </ul>
+          </nav>
+
+          <button
+            class="mobile-menu-btn"
+            id="mobileMenuBtn"
+            aria-label="Toggle menu"
+          >
+            ☰
+          </button>
         </div>
+      </div>
     </header>
 
     <!-- Hero Section -->
     <section class="hero">
-        <div class="container">
-            <div class="hero-content">
-                <div class="hero-text">
-                    <span class="hero-badge">✨ Your Natural Beauty Journey Starts Here</span>
-                    <h1>Discover Your <span>Natural Glow</span> From Within</h1>
-                    <p class="hero-description">
-                        We research and review natural health and beauty products so you can make informed decisions. Honest reviews, science-backed insights, no hype.
-                    </p>
-                    <div class="hero-cta">
-                        <a href="blog.html" class="btn btn-primary btn-lg">Explore Reviews</a>
-                        <a href="about.html" class="btn btn-secondary btn-lg">Learn More</a>
-                    </div>
-                    <div class="hero-stats">
-                        <div class="stat-item">
-                            <div class="stat-number">100%</div>
-                            <div class="stat-label">Honest Reviews</div>
-                        </div>
-                        <div class="stat-item">
-                            <div class="stat-number">Research</div>
-                            <div class="stat-label">Based Approach</div>
-                        </div>
-                        <div class="stat-item">
-                            <div class="stat-number">Natural</div>
-                            <div class="stat-label">Solutions Focus</div>
-                        </div>
-                    </div>
-                </div>
-                <div class="hero-image">
-                    <img src="https://images.unsplash.com/photo-1596755389378-c31d21fd1273?w=600&h=700&fit=crop" alt="Woman with natural glowing skin" loading="lazy">
-                </div>
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-text">
+            <span class="hero-badge"
+              >✨ Your Natural Beauty Journey Starts Here</span
+            >
+            <h1>Discover Your <span>Natural Glow</span> From Within</h1>
+            <p class="hero-description">
+              We research and review natural health and beauty products so you
+              can make informed decisions. Honest reviews, science-backed
+              insights, no hype.
+            </p>
+            <div class="hero-cta">
+              <a href="/blog" class="btn btn-primary btn-lg">Explore Reviews</a>
+              <a href="/about" class="btn btn-secondary btn-lg">Learn More</a>
             </div>
+            <div class="hero-stats">
+              <div class="stat-item">
+                <div class="stat-number">100%</div>
+                <div class="stat-label">Honest Reviews</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-number">Research</div>
+                <div class="stat-label">Based Approach</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-number">Natural</div>
+                <div class="stat-label">Solutions Focus</div>
+              </div>
+            </div>
+          </div>
+          <div class="hero-image">
+            <img
+              src="https://images.unsplash.com/photo-1596755389378-c31d21fd1273?w=600&h=700&fit=crop"
+              alt="Woman with natural glowing skin"
+              loading="lazy"
+            />
+          </div>
         </div>
+      </div>
     </section>
 
     <!-- Featured Reviews Section -->
     <section class="section bg-cream">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-badge">Featured Reviews</span>
-                <h2>Our Latest Product Reviews</h2>
-                <p>In-depth, honest reviews to help you find the right products for your wellness journey.</p>
-            </div>
-            
-            <div class="reviews-grid">
-                <!-- Review Card 1: PrimeBiome -->
-                <article class="review-card">
-                    <div class="review-card-image">
-                        <img src="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=400&h=300&fit=crop" alt="Gut health and skin connection" loading="lazy">
-                        <span class="review-card-badge">Top Pick</span>
-                    </div>
-                    <div class="review-card-content">
-                        <span class="review-card-category">Skin & Gut Health</span>
-                        <h3 class="review-card-title">
-                            <a href="blog/primebiome-review.html">PrimeBiome Review 2025: Does It Really Work?</a>
-                        </h3>
-                        <p class="review-card-excerpt">An in-depth look at this probiotic supplement designed to support the gut-skin connection.</p>
-                        <div class="review-card-rating">
-                            <span class="stars">★★★★★</span>
-                            <span class="rating-text">4.8/5</span>
-                        </div>
-                        <div class="review-card-footer">
-                            <a href="blog/primebiome-review.html" class="review-card-link">Read Full Review →</a>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- Review Card 2: Kerassentials -->
-                <article class="review-card">
-                    <div class="review-card-image">
-                        <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=400&h=300&fit=crop" alt="Healthy nails and skin" loading="lazy">
-                    </div>
-                    <div class="review-card-content">
-                        <span class="review-card-category">Nail & Skin Health</span>
-                        <h3 class="review-card-title">
-                            <a href="blog/kerassentials-review.html">Kerassentials Review: Natural Nail Support</a>
-                        </h3>
-                        <p class="review-card-excerpt">Exploring this natural formula designed to support healthy nails and skin.</p>
-                        <div class="review-card-rating">
-                            <span class="stars">★★★★☆</span>
-                            <span class="rating-text">4.5/5</span>
-                        </div>
-                        <div class="review-card-footer">
-                            <a href="blog/kerassentials-review.html" class="review-card-link">Read Full Review →</a>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- Review Card 3: Divine Locks -->
-                <article class="review-card">
-                    <div class="review-card-image">
-                        <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=400&h=300&fit=crop" alt="Healthy hair" loading="lazy">
-                    </div>
-                    <div class="review-card-content">
-                        <span class="review-card-category">Hair Health</span>
-                        <h3 class="review-card-title">
-                            <a href="blog/divine-locks-review.html">Divine Locks Review: Hair Growth Support</a>
-                        </h3>
-                        <p class="review-card-excerpt">A comprehensive review of this supplement designed to support thicker, healthier hair.</p>
-                        <div class="review-card-rating">
-                            <span class="stars">★★★★☆</span>
-                            <span class="rating-text">4.3/5</span>
-                        </div>
-                        <div class="review-card-footer">
-                            <a href="blog/divine-locks-review.html" class="review-card-link">Read Full Review →</a>
-                        </div>
-                    </div>
-                </article>
-            </div>
-            
-            <div class="text-center mt-4">
-                <a href="blog.html" class="btn btn-outline">View All Reviews</a>
-            </div>
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">Featured Reviews</span>
+          <h2>Our Latest Product Reviews</h2>
+          <p>
+            In-depth, honest reviews to help you find the right products for
+            your wellness journey.
+          </p>
         </div>
+
+        <div class="reviews-grid">
+          <!-- Review Card 1: PrimeBiome -->
+          <article class="review-card">
+            <div class="review-card-image">
+              <img
+                src="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=400&h=300&fit=crop"
+                alt="Gut health and skin connection"
+                loading="lazy"
+              />
+              <span class="review-card-badge">Top Pick</span>
+            </div>
+            <div class="review-card-content">
+              <span class="review-card-category">Skin & Gut Health</span>
+              <h3 class="review-card-title">
+                <a href="/blog/primebiome-review"
+                  >PrimeBiome Review 2025: Does It Really Work?</a
+                >
+              </h3>
+              <p class="review-card-excerpt">
+                An in-depth look at this probiotic supplement designed to
+                support the gut-skin connection.
+              </p>
+              <div class="review-card-rating">
+                <span class="stars">★★★★★</span>
+                <span class="rating-text">4.8/5</span>
+              </div>
+              <div class="review-card-footer">
+                <a href="/blog/primebiome-review" class="review-card-link"
+                  >Read Full Review →</a
+                >
+              </div>
+            </div>
+          </article>
+
+          <!-- Review Card 2: Kerassentials -->
+          <article class="review-card">
+            <div class="review-card-image">
+              <img
+                src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=400&h=300&fit=crop"
+                alt="Healthy nails and skin"
+                loading="lazy"
+              />
+            </div>
+            <div class="review-card-content">
+              <span class="review-card-category">Nail & Skin Health</span>
+              <h3 class="review-card-title">
+                <a href="/blog/kerassentials-review"
+                  >Kerassentials Review: Natural Nail Support</a
+                >
+              </h3>
+              <p class="review-card-excerpt">
+                Exploring this natural formula designed to support healthy nails
+                and skin.
+              </p>
+              <div class="review-card-rating">
+                <span class="stars">★★★★☆</span>
+                <span class="rating-text">4.5/5</span>
+              </div>
+              <div class="review-card-footer">
+                <a href="/blog/kerassentials-review" class="review-card-link"
+                  >Read Full Review →</a
+                >
+              </div>
+            </div>
+          </article>
+
+          <!-- Review Card 3: Divine Locks -->
+          <article class="review-card">
+            <div class="review-card-image">
+              <img
+                src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=400&h=300&fit=crop"
+                alt="Healthy hair"
+                loading="lazy"
+              />
+            </div>
+            <div class="review-card-content">
+              <span class="review-card-category">Hair Health</span>
+              <h3 class="review-card-title">
+                <a href="/blog/divine-locks-review"
+                  >Divine Locks Review: Hair Growth Support</a
+                >
+              </h3>
+              <p class="review-card-excerpt">
+                A comprehensive review of this supplement designed to support
+                thicker, healthier hair.
+              </p>
+              <div class="review-card-rating">
+                <span class="stars">★★★★☆</span>
+                <span class="rating-text">4.3/5</span>
+              </div>
+              <div class="review-card-footer">
+                <a href="/blog/divine-locks-review" class="review-card-link"
+                  >Read Full Review →</a
+                >
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="text-center mt-4">
+          <a href="/blog" class="btn btn-outline">View All Reviews</a>
+        </div>
+      </div>
     </section>
 
     <!-- Categories Section -->
     <section class="section">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-badge">Categories</span>
-                <h2>Explore By Category</h2>
-                <p>Find products and information tailored to your specific wellness goals.</p>
-            </div>
-            
-            <div class="categories-grid">
-                <a href="blog.html#skin" class="category-card">
-                    <div class="category-icon">✨</div>
-                    <h4>Skin Health</h4>
-                    <p>Supplements for radiant, youthful-looking skin</p>
-                </a>
-                
-                <a href="blog.html#hair" class="category-card">
-                    <div class="category-icon">💇</div>
-                    <h4>Hair Health</h4>
-                    <p>Solutions for thicker, healthier hair</p>
-                </a>
-                
-                <a href="blog.html#gut" class="category-card">
-                    <div class="category-icon">🌿</div>
-                    <h4>Gut Health</h4>
-                    <p>Probiotics and digestive support</p>
-                </a>
-                
-                <a href="blog.html#wellness" class="category-card">
-                    <div class="category-icon">💪</div>
-                    <h4>Women's Wellness</h4>
-                    <p>Overall health and vitality support</p>
-                </a>
-            </div>
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">Categories</span>
+          <h2>Explore By Category</h2>
+          <p>
+            Find products and information tailored to your specific wellness
+            goals.
+          </p>
         </div>
+
+        <div class="categories-grid">
+          <a href="/blog#skin" class="category-card">
+            <div class="category-icon">✨</div>
+            <h4>Skin Health</h4>
+            <p>Supplements for radiant, youthful-looking skin</p>
+          </a>
+
+          <a href="/blog#hair" class="category-card">
+            <div class="category-icon">💇</div>
+            <h4>Hair Health</h4>
+            <p>Solutions for thicker, healthier hair</p>
+          </a>
+
+          <a href="/blog#gut" class="category-card">
+            <div class="category-icon">🌿</div>
+            <h4>Gut Health</h4>
+            <p>Probiotics and digestive support</p>
+          </a>
+
+          <a href="/blog#wellness" class="category-card">
+            <div class="category-icon">💪</div>
+            <h4>Women's Wellness</h4>
+            <p>Overall health and vitality support</p>
+          </a>
+        </div>
+      </div>
     </section>
 
     <!-- About Preview Section -->
     <section class="section bg-cream">
-        <div class="container">
-            <div class="about-preview">
-                <div class="about-image">
-                    <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=500&h=600&fit=crop" alt="Natural wellness and self-care" loading="lazy">
-                </div>
-                <div class="about-content">
-                    <span class="section-badge">About Us</span>
-                    <h2>Honest Reviews You Can Trust</h2>
-                    <p>
-                        At Glowing Naturally, we believe that true beauty starts from within. We're dedicated to researching and reviewing natural health and beauty products to help you make informed decisions.
-                    </p>
-                    <p>
-                        Our reviews are based on thorough research of ingredients, scientific studies, and real user experiences. We never make exaggerated claims or use fake testimonials.
-                    </p>
-                    <div class="about-features">
-                        <div class="about-feature">
-                            <div class="about-feature-icon">✓</div>
-                            <span>Research-Based Reviews</span>
-                        </div>
-                        <div class="about-feature">
-                            <div class="about-feature-icon">✓</div>
-                            <span>Honest Pros & Cons</span>
-                        </div>
-                        <div class="about-feature">
-                            <div class="about-feature-icon">✓</div>
-                            <span>No Fake Testimonials</span>
-                        </div>
-                        <div class="about-feature">
-                            <div class="about-feature-icon">✓</div>
-                            <span>Science-Backed Insights</span>
-                        </div>
-                    </div>
-                    <a href="about.html" class="btn btn-primary">Learn More About Us</a>
-                </div>
+      <div class="container">
+        <div class="about-preview">
+          <div class="about-image">
+            <img
+              src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=500&h=600&fit=crop"
+              alt="Natural wellness and self-care"
+              loading="lazy"
+            />
+          </div>
+          <div class="about-content">
+            <span class="section-badge">About Us</span>
+            <h2>Honest Reviews You Can Trust</h2>
+            <p>
+              At Glowing Naturally, we believe that true beauty starts from
+              within. We're dedicated to researching and reviewing natural
+              health and beauty products to help you make informed decisions.
+            </p>
+            <p>
+              Our reviews are based on thorough research of ingredients,
+              scientific studies, and real user experiences. We never make
+              exaggerated claims or use fake testimonials.
+            </p>
+            <div class="about-features">
+              <div class="about-feature">
+                <div class="about-feature-icon">✓</div>
+                <span>Research-Based Reviews</span>
+              </div>
+              <div class="about-feature">
+                <div class="about-feature-icon">✓</div>
+                <span>Honest Pros & Cons</span>
+              </div>
+              <div class="about-feature">
+                <div class="about-feature-icon">✓</div>
+                <span>No Fake Testimonials</span>
+              </div>
+              <div class="about-feature">
+                <div class="about-feature-icon">✓</div>
+                <span>Science-Backed Insights</span>
+              </div>
             </div>
+            <a href="/about" class="btn btn-primary">Learn More About Us</a>
+          </div>
         </div>
+      </div>
     </section>
 
     <!-- Educational Content Section -->
     <section class="section">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-badge">Learn</span>
-                <h2>Educational Articles</h2>
-                <p>Helpful guides and information to support your wellness journey.</p>
-            </div>
-            
-            <div class="reviews-grid">
-                <article class="review-card">
-                    <div class="review-card-image">
-                        <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=400&h=300&fit=crop" alt="Gut health foods" loading="lazy">
-                    </div>
-                    <div class="review-card-content">
-                        <span class="review-card-category">Education</span>
-                        <h3 class="review-card-title">
-                            <a href="blog/gut-skin-connection.html">The Gut-Skin Connection Explained</a>
-                        </h3>
-                        <p class="review-card-excerpt">Discover how your gut health may be affecting your skin and what you can do about it.</p>
-                        <div class="review-card-footer">
-                            <a href="blog/gut-skin-connection.html" class="review-card-link">Read Article →</a>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="review-card">
-                    <div class="review-card-image">
-                        <img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?w=400&h=300&fit=crop" alt="Hair care" loading="lazy">
-                    </div>
-                    <div class="review-card-content">
-                        <span class="review-card-category">Education</span>
-                        <h3 class="review-card-title">
-                            <a href="blog/hair-loss-women-guide.html">Understanding Hair Loss in Women</a>
-                        </h3>
-                        <p class="review-card-excerpt">A comprehensive guide to causes, prevention, and natural solutions for hair thinning.</p>
-                        <div class="review-card-footer">
-                            <a href="blog/hair-loss-women-guide.html" class="review-card-link">Read Article →</a>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="review-card">
-                    <div class="review-card-image">
-                        <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=400&h=300&fit=crop" alt="Wellness and self-care" loading="lazy">
-                    </div>
-                    <div class="review-card-content">
-                        <span class="review-card-category">Education</span>
-                        <h3 class="review-card-title">
-                            <a href="blog.html">Natural Beauty Tips for Women 35+</a>
-                        </h3>
-                        <p class="review-card-excerpt">Simple, effective strategies for maintaining your natural glow as you age gracefully.</p>
-                        <div class="review-card-footer">
-                            <a href="blog.html" class="review-card-link">Read Article →</a>
-                        </div>
-                    </div>
-                </article>
-            </div>
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">Learn</span>
+          <h2>Educational Articles</h2>
+          <p>
+            Helpful guides and information to support your wellness journey.
+          </p>
         </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div class="review-card-image">
+              <img
+                src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=400&h=300&fit=crop"
+                alt="Gut health foods"
+                loading="lazy"
+              />
+            </div>
+            <div class="review-card-content">
+              <span class="review-card-category">Education</span>
+              <h3 class="review-card-title">
+                <a href="/blog/gut-skin-connection"
+                  >The Gut-Skin Connection Explained</a
+                >
+              </h3>
+              <p class="review-card-excerpt">
+                Discover how your gut health may be affecting your skin and what
+                you can do about it.
+              </p>
+              <div class="review-card-footer">
+                <a href="/blog/gut-skin-connection" class="review-card-link"
+                  >Read Article →</a
+                >
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-card-image">
+              <img
+                src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?w=400&h=300&fit=crop"
+                alt="Hair care"
+                loading="lazy"
+              />
+            </div>
+            <div class="review-card-content">
+              <span class="review-card-category">Education</span>
+              <h3 class="review-card-title">
+                <a href="/blog/hair-loss-women-guide"
+                  >Understanding Hair Loss in Women</a
+                >
+              </h3>
+              <p class="review-card-excerpt">
+                A comprehensive guide to causes, prevention, and natural
+                solutions for hair thinning.
+              </p>
+              <div class="review-card-footer">
+                <a href="/blog/hair-loss-women-guide" class="review-card-link"
+                  >Read Article →</a
+                >
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-card-image">
+              <img
+                src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=400&h=300&fit=crop"
+                alt="Wellness and self-care"
+                loading="lazy"
+              />
+            </div>
+            <div class="review-card-content">
+              <span class="review-card-category">Education</span>
+              <h3 class="review-card-title">
+                <a href="/blog">Natural Beauty Tips for Women 35+</a>
+              </h3>
+              <p class="review-card-excerpt">
+                Simple, effective strategies for maintaining your natural glow
+                as you age gracefully.
+              </p>
+              <div class="review-card-footer">
+                <a href="/blog" class="review-card-link">Read Article →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
     </section>
 
     <!-- Newsletter Section -->
     <section class="section">
-        <div class="container">
-            <div class="newsletter">
-                <h2>Join Our Community</h2>
-                <p>Get our free 7-Day Glow Guide plus weekly tips on natural health and beauty delivered to your inbox.</p>
-                <form class="newsletter-form" action="#" method="POST">
-                    <input type="email" name="email" placeholder="Enter your email address" required aria-label="Email address">
-                    <button type="submit" class="btn">Get Free Guide</button>
-                </form>
-                <p class="newsletter-disclaimer">We respect your privacy. Unsubscribe anytime.</p>
-            </div>
+      <div class="container">
+        <div class="newsletter">
+          <h2>Join Our Community</h2>
+          <p>
+            Get our free 7-Day Glow Guide plus weekly tips on natural health and
+            beauty delivered to your inbox.
+          </p>
+          <form class="newsletter-form" action="#" method="POST">
+            <input
+              type="email"
+              name="email"
+              placeholder="Enter your email address"
+              required
+              aria-label="Email address"
+            />
+            <button type="submit" class="btn">Get Free Guide</button>
+          </form>
+          <p class="newsletter-disclaimer">
+            We respect your privacy. Unsubscribe anytime.
+          </p>
         </div>
+      </div>
     </section>
 
     <!-- Footer -->
     <footer class="footer">
-        <div class="container">
-            <div class="footer-grid">
-                <div class="footer-brand">
-                    <div class="logo-text">Glowing<span style="color: var(--primary-light);">Naturally</span></div>
-                    <p>Your trusted source for honest reviews of natural health and beauty products.</p>
-                    <div class="footer-social">
-                        <a href="#" aria-label="Pinterest">📌</a>
-                        <a href="#" aria-label="Instagram">📷</a>
-                        <a href="#" aria-label="Facebook">📘</a>
-                    </div>
-                </div>
-                
-                <div class="footer-column">
-                    <h4>Quick Links</h4>
-                    <ul class="footer-links">
-                        <li><a href="index.html">Home</a></li>
-                        <li><a href="blog.html">Reviews</a></li>
-                        <li><a href="about.html">About Us</a></li>
-                        <li><a href="contact.html">Contact</a></li>
-                    </ul>
-                </div>
-                
-                <div class="footer-column">
-                    <h4>Categories</h4>
-                    <ul class="footer-links">
-                        <li><a href="blog.html#skin">Skin Health</a></li>
-                        <li><a href="blog.html#hair">Hair Health</a></li>
-                        <li><a href="blog.html#gut">Gut Health</a></li>
-                        <li><a href="blog.html#wellness">Women's Wellness</a></li>
-                    </ul>
-                </div>
-                
-                <div class="footer-column">
-                    <h4>Legal</h4>
-                    <ul class="footer-links">
-                        <li><a href="privacy.html">Privacy Policy</a></li>
-                        <li><a href="disclosure.html">Affiliate Disclosure</a></li>
-                        <li><a href="contact.html">Contact Us</a></li>
-                    </ul>
-                </div>
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <div class="logo-text">
+              Glowing<span style="color: var(--primary-light)">Naturally</span>
             </div>
-            
-            <div class="footer-bottom">
-                <p>&copy; 2025 Glowing Naturally. All rights reserved.</p>
-                <div class="footer-bottom-links">
-                    <a href="privacy.html">Privacy</a>
-                    <a href="disclosure.html">Disclosure</a>
-                </div>
+            <p>
+              Your trusted source for honest reviews of natural health and
+              beauty products.
+            </p>
+            <div class="footer-social">
+              <a href="#" aria-label="Pinterest">📌</a>
+              <a href="#" aria-label="Instagram">📷</a>
+              <a href="#" aria-label="Facebook">📘</a>
             </div>
+          </div>
+
+          <div class="footer-column">
+            <h4>Quick Links</h4>
+            <ul class="footer-links">
+              <li><a href="/">Home</a></li>
+              <li><a href="/blog">Reviews</a></li>
+              <li><a href="/about">About Us</a></li>
+              <li><a href="/contact">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <h4>Categories</h4>
+            <ul class="footer-links">
+              <li><a href="/blog#skin">Skin Health</a></li>
+              <li><a href="/blog#hair">Hair Health</a></li>
+              <li><a href="/blog#gut">Gut Health</a></li>
+              <li><a href="/blog#wellness">Women's Wellness</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <h4>Legal</h4>
+            <ul class="footer-links">
+              <li><a href="/privacy">Privacy Policy</a></li>
+              <li><a href="/disclosure">Affiliate Disclosure</a></li>
+              <li><a href="/contact">Contact Us</a></li>
+            </ul>
+          </div>
         </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2025 Glowing Naturally. All rights reserved.</p>
+          <div class="footer-bottom-links">
+            <a href="/privacy">Privacy</a>
+            <a href="/disclosure">Disclosure</a>
+          </div>
+        </div>
+      </div>
     </footer>
 
     <!-- Mobile Menu Script -->
     <script>
-        document.getElementById('mobileMenuBtn').addEventListener('click', function() {
-            document.getElementById('navMenu').classList.toggle('active');
+      document
+        .getElementById("mobileMenuBtn")
+        .addEventListener("click", function () {
+          document.getElementById("navMenu").classList.toggle("active");
         });
     </script>
-</body>
+  </body>
 </html>
